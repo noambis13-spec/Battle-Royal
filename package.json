@@ -1,0 +1,9 @@
+{
+  "name": "wbr-server",
+  "version": "1.0.0",
+  "description": "World Battle Royale multiplayer server (rooms, host world + guest profiles). Deploy on Render.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "ws": "^8.18.0" }
+}
